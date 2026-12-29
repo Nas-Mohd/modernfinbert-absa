@@ -36,12 +36,13 @@ APA 7th. One list for the proposal, the reflection report, the project and the F
 
 ## Drivers of the Ringgit (section 9.1)
 
-Added 2026-12-29 for the literature review. Papers seen as abstracts only: Hui, Inoue & Rossi, Kim et al., Koske, Yilmazkuday.
+Added 2026-12-29 for the literature review. Papers seen as abstracts only: Aftab et al., Andersen et al., Hui, Inoue & Rossi, Kim et al., Koske, Reboredo, Wang & Lee, Yilmazkuday.
 
 Also used in 9.1 and listed above: Andersen et al. (2003), AMRO (2024), Fratzscher et al. (2015), Kawai & Pontines (2016).
 
 | Reference | Use | Check |
 |---|---|---|
+| Aftab, M., Shah, S. Z. A., & Ismail, I. (2019). Does gold act as a hedge or a safe haven against equity and currency in Asia? *Global Business Review, 20*(1), 105–118. | R | ✓ |
 | Bank Negara Malaysia. (2023). The exchange rate and the Malaysian economy. In *Annual report 2022*. https://www.bnm.gov.my/documents/20124/10150308/ar2022_en_box1.pdf | R | ✓ |
 | Bank Negara Malaysia. (2025). The drivers of the ringgit. In *Annual report 2024*. https://www.bnm.gov.my/media/11fnuwg5/ar2024_en_box2.pdf | R | ✓ |
 | Butt, S., Ramakrishnan, S., Loganathan, N., & Chohan, M. A. (2020). Evaluating the exchange rate and commodity price nexus in Malaysia: Evidence from the threshold cointegration approach. *Financial Innovation, 6*(1), 1–19. https://doi.org/10.1186/s40854-020-00181-6 | R | ✓ |
@@ -55,8 +56,10 @@ Also used in 9.1 and listed above: Andersen et al. (2003), AMRO (2024), Fratzsch
 | Kocoglu, M., Kyophilavong, P., Awan, A., & Lim, S. Y. (2023). Time-varying causality between oil price and exchange rate in five ASEAN economies. *Economic Change and Restructuring, 56*(2), 1007–1031. https://doi.org/10.1007/s10644-022-09457-6 | R | ✓ |
 | Koske, I. (2008). Assessing the equilibrium exchange rate of the Malaysian ringgit: A comparison of alternative approaches. *Asian Economic Journal, 22*(2), 179–208. | R | ✓ |
 | Quadry, M. O., Mohamad, A., & Yusof, Y. (2017). On the Malaysian ringgit exchange rate determination and recent depreciation. *International Journal of Economics, Management and Accounting, 25*(1), 1–26. | R | ✓ |
+| Reboredo, J. C. (2013). Is gold a safe haven or a hedge for the US dollar? Implications for risk management. *Journal of Banking & Finance, 37*(8), 2665–2676. https://doi.org/10.1016/j.jbankfin.2013.03.020 | R | ✓ |
 | Salisu, A. A., & Sikiru, A. A. (2021). Palm oil price–exchange rate nexus in Indonesia and Malaysia. *Bulletin of Monetary Economics and Banking, 24*(2), 169–180. | R | ✓ |
 | Tng, B. H., Raghavan, M., & Teh, T. H. (2017). *Macro-financial effects of portfolio flows: Malaysia’s experience* (CAMA Working Paper No. 35/2017). Australian National University. https://crawford.anu.edu.au/sites/default/files/2025-02/35_2017_hwa_raghavan_huey.pdf | R | ✓ |
+| Wang, K.-M., & Lee, Y.-M. (2022). Is gold a safe haven for exchange rate risks? An empirical study of major currency countries. *Journal of Multinational Financial Management, 63*, 100705. https://doi.org/10.1016/j.mulfin.2021.100705 | R | ✓ |
 | Yilmazkuday, H. (2025). Geopolitical risks and exchange rates. *Finance Research Letters, 74*, 106769. https://doi.org/10.1016/j.frl.2025.106769 | R | ✓ |
 | Zaidi, M. A. S., & Karim, Z. A. (2014). Impact of Singapore, US and Japanese macroeconomic shocks on Malaysian economy: A sign-restricted SVAR analysis. *Jurnal Pengurusan, 41*, 113–122. | R | ✓ |
 | Zaidi, M. A. S., Karim, Z. A., & Kefeli, Z. (2018). Impact of China on Malaysian economy: Empirical evidence of sign-restricted structural vector autoregression (SVAR) model. *Asian Academy of Management Journal of Accounting and Finance, 14*(2), 25–44. https://doi.org/10.21315/aamjaf2018.14.2.2 | R | ✓ |
