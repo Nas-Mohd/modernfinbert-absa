@@ -1,6 +1,6 @@
 # References
 
-APA 7th. One list for the proposal, the reflection report, the project and the FYP. Last updated 2026-12-28.
+APA 7th. One list for the proposal, the reflection report, the project and the FYP. Last updated 2026-12-29.
 
 **Use:** `P` cited in the proposal · `R` in the reflection report's draft reference list · `D` cited or used in the project's docs and code · `N` not used yet, relevant now · `F` not used yet, likely useful for the FYP.
 
@@ -11,17 +11,17 @@ APA 7th. One list for the proposal, the reflection report, the project and the F
 
 | Reference | Use | Check |
 |---|---|---|
-| Andersen, T. G., Bollerslev, T., Diebold, F. X., & Vega, C. (2003). Micro effects of macro announcements: Real-time price discovery in foreign exchange. *American Economic Review, 93*(1), 38–62. https://www.nber.org/papers/w8959 | D | ~ |
-| ASEAN+3 Macroeconomic Research Office. (2024). Decomposing drivers of the ringgit (Selected Issue 2, by Y. F. Ho). In *Annual consultation report: Malaysia 2024*. https://amro-asia.org/wp-content/uploads/2024/10/Selected-Issue-2_Decomposing-Drivers-of-the-Ringgit.pdf (the ringgit–yuan correlation is in a figure, so read the value there) | D | ✓ |
+| Andersen, T. G., Bollerslev, T., Diebold, F. X., & Vega, C. (2003). Micro effects of macro announcements: Real-time price discovery in foreign exchange. *American Economic Review, 93*(1), 38–62. https://www.nber.org/papers/w8959 | R D | ✓ |
+| ASEAN+3 Macroeconomic Research Office. (2024). Decomposing drivers of the ringgit (Selected Issue 2, by Y. F. Ho). In *Annual consultation report: Malaysia 2024*. https://amro-asia.org/wp-content/uploads/2024/10/Selected-Issue-2_Decomposing-Drivers-of-the-Ringgit.pdf (the ringgit–yuan correlation is in a figure, so read the value there) | R D | ✓ |
 | Cormun, V., & Ristolainen, K. (2026). Exchange rate narratives. *Journal of International Money and Finance*. Advance online publication. https://doi.org/10.1016/j.jimonfin.2026.103627 | P R | ✓ |
 | Ding, H., Shi, X., Deng, R., Faroog, S., Dewi, D. A., Abdullah, S. N., & Malek, B. A. (2024). *EUR/USD exchange rate forecasting incorporating text mining based on pre-trained language models and deep learning methods*. arXiv. https://arxiv.org/abs/2411.07560 | N F | ✓ |
 | Engel, C., & West, K. D. (2005). Exchange rates and fundamentals. *Journal of Political Economy, 113*(3), 485–517. https://ideas.repec.org/a/ucp/jpolec/v113y2005i3p485-517.html | D | ~ |
 | Filippou, I., Rapach, D. E., Taylor, M. P., & Zhou, G. (2026). Economic fundamentals and short-run exchange rate prediction: A machine-learning perspective. *Journal of Financial and Quantitative Analysis*. https://jfqa.org/?p=10665 (volume not confirmed) | D F | ✓ |
 | Filippou, I., Taylor, M. P., & Wang, Z. (2024). Media sentiment and currency reversals. *Journal of Financial and Quantitative Analysis, 59*(3), 1401–1429. https://ideas.repec.org/a/cup/jfinqa/v59y2024i3p1401-1429_14.html | D F | ✓ |
 | Fratzscher, M., & Mehl, A. (2014). China's dominance hypothesis and the emergence of a tri-polar global currency system. *The Economic Journal, 124*(581), 1343–1370. https://econpapers.repec.org/RePEc:wly:econjl:v:124:y:2014:i:581:p:1343-1370 | D | ~ |
-| Fratzscher, M., Rime, D., Sarno, L., & Zinna, G. (2015). The scapegoat theory of exchange rates: The first tests. *Journal of Monetary Economics, 70*, 1–21. https://doi.org/10.1016/j.jmoneco.2014.09.001 | P R | ~ |
+| Fratzscher, M., Rime, D., Sarno, L., & Zinna, G. (2015). The scapegoat theory of exchange rates: The first tests. *Journal of Monetary Economics, 70*, 1–21. https://doi.org/10.1016/j.jmoneco.2014.09.001 | P R | ✓ |
 | Hillebrand, E., Mikkelsen, J. G., Spreng, L., & Urga, G. (2023). Exchange rates and macroeconomic fundamentals: Evidence of instabilities from time-varying factor loadings. *Journal of Applied Econometrics, 38*(6), 857–877. https://doi.org/10.1002/jae.2985 | P F | ~ |
-| Kawai, M., & Pontines, V. (2016). Is there really a renminbi bloc in Asia? A modified Frankel–Wei approach. *Journal of International Money and Finance, 62*, 72–97. https://ideas.repec.org/a/eee/jimfin/v62y2016icp72-97.html | D | ~ |
+| Kawai, M., & Pontines, V. (2016). Is there really a renminbi bloc in Asia? A modified Frankel–Wei approach. *Journal of International Money and Finance, 62*, 72–97. https://ideas.repec.org/a/eee/jimfin/v62y2016icp72-97.html | R D | ✓ |
 | Kilic, R. (2025). *Virtue or mirage? Complexity in exchange rate prediction* (FEDS 2025-089r1, revised 2026). Board of Governors of the Federal Reserve System. https://doi.org/10.17016/FEDS.2025.089r1 | D F | ✓ |
 | Kremens, L., Martin, I. W. R., & Varela, L. (2025). Long-horizon exchange rate expectations. *The Journal of Finance, 80*(6), 3695–3724. https://doi.org/10.1111/jofi.13504 | P F | ✓ |
 | Küçüklerli, K. B., & Ulusoy, V. (2024). Sentiment-driven exchange rate forecasting: Integrating Twitter analysis with economic indicators. *Journal of Applied Finance & Banking, 14*(3), 75–96. https://doi.org/10.47260/jafb/1434 (issue confirmed, pages and DOI not) | P R D | ✗ |
@@ -33,6 +33,33 @@ APA 7th. One list for the proposal, the reflection report, the project and the F
 | Subramanian, A., & Kessler, M. (2012). *The renminbi bloc is here: Asia down, rest of the world to go?* (Working Paper 12-19). Peterson Institute for International Economics. https://ideas.repec.org/p/iie/wpaper/wp12-19.html | D | ✓ |
 | Verdelhan, A. (2018). The share of systematic variation in bilateral exchange rates. *The Journal of Finance, 73*(1), 375–418. https://ideas.repec.org/a/bla/jfinan/v73y2018i1p375-418.html | D | ~ |
 | Xing, F., Hoang, D.-H., & Vo, D.-V. (2021). High-frequency news sentiment and its application to forex market prediction. *Proceedings of the 54th Hawaii International Conference on System Sciences*, 1583–1592. https://aisel.aisnet.org/hicss-54/da/machine_learning_in_finance/5 | D F | ✓ |
+
+## Drivers of the Ringgit (section 9.1)
+
+Added 2026-12-29 for the literature review. Papers seen as abstracts only: Hui, Inoue & Rossi, Kim et al., Koske, Yilmazkuday.
+
+Also used in 9.1 and listed above: Andersen et al. (2003), AMRO (2024), Fratzscher et al. (2015), Kawai & Pontines (2016).
+
+| Reference | Use | Check |
+|---|---|---|
+| Bank Negara Malaysia. (2023). The exchange rate and the Malaysian economy. In *Annual report 2022*. https://www.bnm.gov.my/documents/20124/10150308/ar2022_en_box1.pdf | R | ✓ |
+| Bank Negara Malaysia. (2025). The drivers of the ringgit. In *Annual report 2024*. https://www.bnm.gov.my/media/11fnuwg5/ar2024_en_box2.pdf | R | ✓ |
+| Butt, S., Ramakrishnan, S., Loganathan, N., & Chohan, M. A. (2020). Evaluating the exchange rate and commodity price nexus in Malaysia: Evidence from the threshold cointegration approach. *Financial Innovation, 6*(1), 1–19. https://doi.org/10.1186/s40854-020-00181-6 | R | ✓ |
+| Cai, F., Joo, H., & Zhang, Z. (2009). *The impact of macroeconomic announcements on real time foreign exchange rates in emerging markets* (International Finance Discussion Papers No. 973). Board of Governors of the Federal Reserve System. https://www.federalreserve.gov/pubs/ifdp/2009/973/ifdp973.pdf | R | ✓ |
+| De Bock, R., & de Carvalho Filho, I. (2015). The behavior of currencies during risk-off episodes. *Journal of International Money and Finance, 53*, 218–234. | R | ✓ |
+| Hui, H. C. (2022). The long-run effects of geopolitical risk on foreign exchange markets: Evidence from some ASEAN countries. *International Journal of Emerging Markets, 17*(6), 1543–1564. https://doi.org/10.1108/IJOEM-08-2020-1001 | R | ✓ |
+| Inoue, A., & Rossi, B. (2019). The effects of conventional and unconventional monetary policy on exchange rates. *Journal of International Economics, 118*, 419–447. | R | ✓ |
+| Jongwanich, J., & Kohpaiboon, A. (2013). Capital flows and real exchange rates in emerging Asian countries. *Journal of Asian Economics, 24*, 138–146. | R | ✓ |
+| Keddad, B. (2019). How do the Renminbi and other East Asian currencies co-move? *Journal of International Money and Finance, 91*, 49–70. | R | ✓ |
+| Kim, J., Kim, S., & Park, D. (2020). Monetary policy shocks and exchange rates in Asian countries. *Japan and the World Economy, 56*, 101041. https://doi.org/10.1016/j.japwor.2020.101041 | R | ✓ |
+| Kocoglu, M., Kyophilavong, P., Awan, A., & Lim, S. Y. (2023). Time-varying causality between oil price and exchange rate in five ASEAN economies. *Economic Change and Restructuring, 56*(2), 1007–1031. https://doi.org/10.1007/s10644-022-09457-6 | R | ✓ |
+| Koske, I. (2008). Assessing the equilibrium exchange rate of the Malaysian ringgit: A comparison of alternative approaches. *Asian Economic Journal, 22*(2), 179–208. | R | ✓ |
+| Quadry, M. O., Mohamad, A., & Yusof, Y. (2017). On the Malaysian ringgit exchange rate determination and recent depreciation. *International Journal of Economics, Management and Accounting, 25*(1), 1–26. | R | ✓ |
+| Salisu, A. A., & Sikiru, A. A. (2021). Palm oil price–exchange rate nexus in Indonesia and Malaysia. *Bulletin of Monetary Economics and Banking, 24*(2), 169–180. | R | ✓ |
+| Tng, B. H., Raghavan, M., & Teh, T. H. (2017). *Macro-financial effects of portfolio flows: Malaysia’s experience* (CAMA Working Paper No. 35/2017). Australian National University. https://crawford.anu.edu.au/sites/default/files/2025-02/35_2017_hwa_raghavan_huey.pdf | R | ✓ |
+| Yilmazkuday, H. (2025). Geopolitical risks and exchange rates. *Finance Research Letters, 74*, 106769. https://doi.org/10.1016/j.frl.2025.106769 | R | ✓ |
+| Zaidi, M. A. S., & Karim, Z. A. (2014). Impact of Singapore, US and Japanese macroeconomic shocks on Malaysian economy: A sign-restricted SVAR analysis. *Jurnal Pengurusan, 41*, 113–122. | R | ✓ |
+| Zaidi, M. A. S., Karim, Z. A., & Kefeli, Z. (2018). Impact of China on Malaysian economy: Empirical evidence of sign-restricted structural vector autoregression (SVAR) model. *Asian Academy of Management Journal of Accounting and Finance, 14*(2), 25–44. https://doi.org/10.21315/aamjaf2018.14.2.2 | R | ✓ |
 
 ## Financial sentiment and ABSA
 
