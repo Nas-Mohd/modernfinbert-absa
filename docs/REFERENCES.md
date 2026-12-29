@@ -32,7 +32,7 @@ APA 7th. One list for the proposal, the reflection report, the project and the F
 | Shiller, R. J. (2019). *Narrative economics: How stories go viral and drive major economic events*. Princeton University Press. | R | ✓ |
 | Subramanian, A., & Kessler, M. (2012). *The renminbi bloc is here: Asia down, rest of the world to go?* (Working Paper 12-19). Peterson Institute for International Economics. https://ideas.repec.org/p/iie/wpaper/wp12-19.html | D | ✓ |
 | Verdelhan, A. (2018). The share of systematic variation in bilateral exchange rates. *The Journal of Finance, 73*(1), 375–418. https://ideas.repec.org/a/bla/jfinan/v73y2018i1p375-418.html | D | ~ |
-| Xing, F., Hoang, D.-H., & Vo, D.-V. (2021). High-frequency news sentiment and its application to forex market prediction. *Proceedings of the 54th Hawaii International Conference on System Sciences*. https://aisel.aisnet.org/hicss-54/da/machine_learning_in_finance/5 | D F | ✓ |
+| Xing, F., Hoang, D.-H., & Vo, D.-V. (2021). High-frequency news sentiment and its application to forex market prediction. *Proceedings of the 54th Hawaii International Conference on System Sciences*, 1583–1592. https://aisel.aisnet.org/hicss-54/da/machine_learning_in_finance/5 | D F | ✓ |
 
 ## Financial sentiment and ABSA
 
